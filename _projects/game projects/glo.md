@@ -10,6 +10,7 @@ category: Game Projects
 Over 3 months, I designed and implemented a custom character shader to easily generate **over 100 unique characters**.<br/>
 This system was created for an upcoming **live operations** game through my university.<br/>
 Each character has a customizable hair color, skin color, face texture, & favorite color, and can be generated in three different "stages" (recruit, cadet, agent).<br/>
+
 <hr>
 {% include figure.liquid loading="eager" path="assets/img/glo/glo1.png" title="lil guys" %}
 <div class="caption">The shader in action!</div>
