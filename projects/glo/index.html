@@ -229,11 +229,179 @@
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">Project Disciple</h1>
-    <p class="post-description"><u><b>Lego-style character generator</b></u><br><span class="techart">Tech Artist</span><br><span class="unreal">Unreal</span>, <span class="other">Blueprints</span>, <span class="other">Live Ops</span><br>August - December 2026</p>
+    <p class="post-description"><u><b>Lego-style character generator</b></u><br><span class="techart">Tech Artist</span><br><span class="unreal">Unreal</span>, <span class="other">Blueprints</span>, <span class="other">Live Ops</span><br>September - November 2026</p>
   </header>
 
   <article>
-    <p>coming soon!</p>
+    <p>Over 3 months, I designed and implemented a custom character shader to easily generate <strong>over 100 unique characters</strong>.<br>
+This system was created for an upcoming <strong>live operations</strong> game through my university.<br>
+Each character has a customizable hair color, skin color, face texture, &amp; favorite color, and can be generated in three different “stages” (recruit, cadet, agent).<br></p>
+<hr>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo1.png" width="100%" height="auto" title="lil guys" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+<div class="caption">The shader in action!</div>
+<hr>
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo3.png" width="100%" height="auto" title="character mat" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+        <div class="caption">Generated character material with default values</div>
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo4.png" width="100%" height="auto" title="character mask" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+        <div class="caption">RGB channel mask for skin, hair, and favorite color</div>
+    </div>
+</div>
+<hr>
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo7.png" width="100%" height="auto" title="material settings" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+        <div class="caption">MaterialInstance settings</div>
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        <center>
+            <b>Character Shader</b><br>
+        </center>
+        - Find character from background DataTable<br>
+        - Query color and face DataTables (Artist Variables below) utilizing this DT info<br>
+        - Set dynamic material instance from returned values<br>
+        - In the shader, utilize mask for different input variables<br>
+        - Eyes perform a "chromakey" to set the color while keeping other face details<br>
+        - All characters have material instances that branch off of a base character material, for easy iteration<br>
+    </div>
+</div>
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo6.png" width="100%" height="auto" title="shader" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+<div class="caption">The complete material</div>
+<hr>
+
+<div class="row">
+    <div class="col-sm mt-3 mt-md-0">
+        <center>
+            <b>Artist Variables</b><br>
+        </center>
+        - Makes changing specific colors/textures much easier for artists<br>
+        - Connected to the main character data table<br>
+        - DataTable of all color information<br>
+        - DataTable of all face IDs and corresponding textures
+        
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo9.png" width="100%" height="auto" title="dt tunefacepool" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+    </div>
+    <div class="col-sm mt-3 mt-md-0">
+        
+
+
+
+<figure>
+  <picture>
+    <!-- Auto scaling with imagemagick -->
+    <!--
+      See https://www.debugbear.com/blog/responsive-images#w-descriptors-and-the-sizes-attribute and
+      https://developer.mozilla.org/en-US/docs/Learn/HTML/Multimedia_and_embedding/Responsive_images for info on defining 'sizes' for responsive images
+    -->
+    
+    <img src="/assets/img/glo/glo8.png" width="100%" height="auto" title="dt tunecolorpool" loading="eager" onerror="this.onerror=null; $('.responsive-img-srcset').remove();">
+  </picture>
+
+  
+</figure>
+
+    </div>
+</div>
 
   </article>
 
