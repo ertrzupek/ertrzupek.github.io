@@ -55,11 +55,3 @@ category: Professional Work
         {% include figure.liquid loading="eager" path="assets/img/conquest26/conquest26-12.jpg" title="conquest26"%}
     </div>
 </div>
-<div class="row">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/conquest26/conquest26-13.jpg" title="conquest26"%}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/conquest26/conquest26-14.jpg" title="conquest26"%}
-    </div>
-</div>
