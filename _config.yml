@@ -8,7 +8,7 @@ middle_name:
 last_name: Trzupek
 email: trzupek@usc.edu
 description: > # the ">" symbol means to ignore newlines until "footer_text:"
-  Emma Trzupek is a game engine designer, producer, and photographer with the desire to create media that brings people together.
+  Emma Trzupek is a multiplayer game engineer, technical artist, and photographer with the desire to create media that brings people together.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
