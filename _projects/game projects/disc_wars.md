@@ -11,7 +11,12 @@ DISC WARS is my final project for the Unreal Gameplay class I took in Fall 2025!
 
 Modeled after the "games" scene of Disney's <i>Tron: Legacy</i>, you play as a program of the Grid. Earn 5 points to win your freedom, or face permanent de-resolution.
 
-<center><b>Playthrough video coming soon!</b></center><br/>
+<div class="row">
+    <div class="col-sm mt-1 mt-md-0">
+        {% include figure.liquid loading="eager" path="assets/img/discwars/gdc.jpeg" %}
+        <div class="caption"><b>Presented at Unreal Education Summit (GDC 2026) by Sanjay Madhav, my professor :)</b></div>
+    </div>
+</div>
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">
